@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Página de Bebidas ofrece bebidas tropicales con popping bobas y cafés artesanales, combinando sabores exóticos y frescura en cada sorbo. ¡Descubre tu nueva bebida favorita!" />
+        <title>Página de Bebidas</title>
+        <link rel="stylesheet" href="css/index.css" />
+    </head>
+    <body>
+        <div id="particles-js"></div>
+
+        <!-- SECTION HEADER -->
+
+        <div class="header-container">
+            <img
+                src="assets/blueberry_uno.webp"
+                alt="Fruta BlueBerry"
+                class="header-fruit-overlay" />
+            <img
+                src="assets/blueberry_uno.webp"
+                alt="Fruta BlueBerry"
+                class="header-fruit-overlay" />
+
+            <div class="bubbles">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <header>
+                <div class="logo">
+                    <p class="logo-header">Logo</p>
+                </div>
+                <nav>
+                    <a href="#menu" class="header-link">Menú</a>
+                    <a href="#footer" class="header-link">Nosotros</a>
+                </nav>
+            </header>
+
+            <div class="header-main">
+                <div class="header-right">
+                    <span class="subtitle anim-item"
+                        >Refréscate al Instante</span
+                    >
+                    <h1 class="title anim-item">
+                        Explosión Tropical en Cada Sorbo
+                    </h1>
+                    <p class="descript anim-item">
+                        Una fusión de frutas exóticas y nuestras inigualables
+                        perlas popping que estallan en tu boca. La bebida que no
+                        sabías que necesitabas.
+                    </p>
+                </div>
+    
+                <div class="header-left">
+                    <img
+                    src="assets/BlueBerry_texto.png"
+                    alt="Bebida BlueBerry" />
+                </div>
+
+                <div class="scroll-arrow">
+                    <i class="fa-solid fa-arrow-down"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION MENU -->
+
+        <section class="container-menu" id="menu">
+            <div class="wrapper-menu">
+                <div class="menu-header">
+                    <span class="our-menu">NUESTRO MENÚ</span>
+                    <h1>Lo Más Popular</h1>
+                </div>
+
+                <nav class="categories">
+                    <ul>
+                        <li class="active">
+                            <a href="#"
+                                ><i class="fas fa-glass-water"></i> Bobas</a
+                            >
+                        </li>
+                        <li>
+                            <a href="#"
+                                ><i class="fa-solid fa-mug-hot"></i> Cafés</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="menu-grid" id="menuGrid"></div>
+            </div>
+        </section>
+
+        <!-- SECTION VISUAL -->
+
+        <section class="container-drink">
+            <div class="container">
+                <div class="area area-3"></div>
+                <div class="area area-4"></div>
+                <div class="area area-5"></div>
+                <div class="area area-1"></div>
+                <div class="area area-2"></div>
+            </div>
+
+            <div class="drink-left">
+                <div class="circle circle--1"></div>
+                <div class="circle circle--2"></div>
+                <div class="circle circle--3"></div>
+
+                <div class="fruit-wrapper fruit-1">
+                    <div class="fruit-float">
+                        <img
+                            class="fruit"
+                            src="assets/blueberry_uno.webp"
+                            alt="Fruta Flotante" />
+                    </div>
+                </div>
+
+                <div class="fruit-wrapper fruit-2">
+                    <div class="fruit-float">
+                        <img
+                            class="fruit"
+                            src="assets/blueberry_uno.webp"
+                            alt="Fruta Flotante" />
+                    </div>
+                </div>
+
+                <div class="fruit-wrapper fruit-3">
+                    <div class="fruit-float">
+                        <img
+                            class="fruit"
+                            src="assets/blueberry_uno.webp"
+                            alt="Fruta Flotante" />
+                    </div>
+                </div>
+
+                <div class="drink-wrapper">
+                    <img
+                        class="drink"
+                        src="assets/BlueBerry_texto.png"
+                        alt="Bebida Animada"
+                        id="mainDrink" />
+                </div>
+            </div>
+
+            <div class="flavors">
+                <div class="flavor-wrapper">
+                    <img
+                        src="assets/blueberry_vaso.png"
+                        class="flavor active"
+                        data-img="assets/BlueBerry_texto.png"
+                        data-fruit="assets/blueberry_uno.webp"
+                        data-color1="#295BF1"
+                        data-color2="#295BF1"
+                        alt="BlueBerry" />
+                </div>
+                <div class="flavor-wrapper">
+                    <img
+                        src="assets/pinacolada_vaso.png"
+                        class="flavor"
+                        data-img="assets/pinacolada.png"
+                        data-fruit="assets/pina.webp"
+                        data-color1="#F9A825"
+                        data-color2="#FFE082"
+                        alt="Piña Colada" />
+                </div>
+                <div class="flavor-wrapper">
+                    <img
+                        src="assets/mojito_vaso.png"
+                        class="flavor"
+                        data-img="assets/Vaso_mojito.png"
+                        data-fruit="assets/limon.webp"
+                        data-color1="#00C853"
+                        data-color2="#B2FF59"
+                        alt="Mojito" />
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION FOOTER -->
+
+        <footer id="footer">
+            <div class="enlaces_social">
+                <a
+                    href="#"
+                    target="_blank"
+                    aria-label="Enlace a Facebook"
+                    ><i class="fa-brands fa-square-facebook"></i
+                ></a>
+                <a
+                    href="#"
+                    target="_blank"
+                    aria-label="Enlace a WhatsApp"
+                    ><i class="fa-brands fa-square-whatsapp"></i
+                ></a>
+            </div>
+            <div class="footer-descript">
+                <p>
+                    En página de bebidas creemos que cada sorbo debe ser una
+                    experiencia. Disfruta nuestras bebidas tropicales con
+                    popping bobas, llenas de sabor y diversión, junto a una
+                    deliciosa variedad de cafés que te acompañan desde la mañana
+                    hasta la tarde.
+                </p>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+        <script
+            src="https://kit.fontawesome.com/96abc3538c.js"
+            crossorigin="anonymous"></script>
+        <script src="js/index.js"></script>
+    </body>
+</html>
